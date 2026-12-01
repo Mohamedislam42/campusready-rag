@@ -1,5 +1,6 @@
 """Streamlit interface for CampusReady."""
 import json
+import os
 import time
 from pathlib import Path
 import pandas as pd
@@ -9,6 +10,23 @@ from src.chatbot import CampusReadyBot
 from src.llm import LLMError
 
 load_dotenv()
+for _key in (
+    "LLM_PROVIDER",
+    "GROQ_API_KEY",
+    "GROQ_MODEL",
+    "HF_TOKEN",
+    "HF_MODEL",
+    "GEMINI_API_KEY",
+    "GEMINI_MODEL",
+    "OPENAI_API_KEY",
+    "OPENAI_MODEL",
+):
+    if not os.getenv(_key):
+        try:
+            if _key in st.secrets:
+                os.environ[_key] = str(st.secrets[_key])
+        except Exception:
+            pass
 
 st.set_page_config(
     page_title="CampusReady — RAG Study Assistant",
