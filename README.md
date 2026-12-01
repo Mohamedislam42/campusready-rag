@@ -1,5 +1,8 @@
 # CampusReady — RAG Academic Study Assistant
 
+**Live Demo:** https://campusready-rag.streamlit.app/  
+**GitHub:** https://github.com/Mohamedislam42/campusready-rag
+
 ## 1. Problem and idea
 CampusReady helps university students turn general study-skills guidance into practical, structured study routines. It answers questions about weekly planning, active recall, spaced repetition, overlapping deadlines, lecture note-taking, exam preparation, focus, group study, academic reading, and burnout prevention. Its target users are university and college students.
 
