@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "How should I create a realistic weekly study timetable?",
+    "expected_source": "01_weekly_planning.md"
+  },
+  {
+    "id": 2,
+    "question": "What is active recall, and how can I use it?",
+    "expected_source": "02_active_recall.md"
+  },
+  {
+    "id": 3,
+    "question": "How does spaced repetition help long-term memory?",
+    "expected_source": "03_spaced_repetition.md"
+  },
+  {
+    "id": 4,
+    "question": "What should I do when I have several deadlines in the same week?",
+    "expected_source": "04_deadline_management.md"
+  },
+  {
+    "id": 5,
+    "question": "How can I take useful notes during a lecture?",
+    "expected_source": "05_lecture_note_taking.md"
+  },
+  {
+    "id": 6,
+    "question": "What is the difference between rereading and retrieval practice?",
+    "expected_source": "06_retrieval_vs_rereading.md"
+  },
+  {
+    "id": 7,
+    "question": "How can I reduce distractions while studying?",
+    "expected_source": "07_focus_and_distractions.md"
+  },
+  {
+    "id": 8,
+    "question": "What is a practical method for breaking down a large assignment?",
+    "expected_source": "08_large_assignments.md"
+  },
+  {
+    "id": 9,
+    "question": "How should I prepare for an exam over two weeks?",
+    "expected_source": "09_two_week_exam_plan.md"
+  },
+  {
+    "id": 10,
+    "question": "What should I do if I do not understand a topic after studying it?",
+    "expected_source": "10_when_a_topic_is_unclear.md"
+  },
+  {
+    "id": 11,
+    "question": "How can group study sessions be made productive?",
+    "expected_source": "11_productive_group_study.md"
+  },
+  {
+    "id": 12,
+    "question": "How can I avoid burnout during a demanding semester?",
+    "expected_source": "12_avoiding_burnout.md"
+  }
+]

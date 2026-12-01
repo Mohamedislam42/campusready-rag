@@ -1,0 +1,467 @@
+﻿id,question,expected_source,retrieval_hit_at_k,top_source,top_score,rag_answer,non_rag_answer,retrieved_sources,relevance_assessment,correctness_assessment,rag_improved
+1,How should I create a realistic weekly study timetable?,01_weekly_planning.md,True,01_weekly_planning.md,0.7876,"To create a realistic weekly study timetable, follow the **Three-Layer Weekly Block Protocol** recommended by CampusReady:
+
+1.  **Lock in fixed commitments:** First, schedule all non-negotiable items such as lectures, labs, work shifts, commuting, meals, and a consistent sleep window.
+2.  **Map urgent milestones:** Place upcoming deadlines, quizzes, and exam dates onto the week view so you can see urgent milestones before assigning specific study hours.
+3.  **Assign focused study blocks:**
+    *   Schedule 50 to 90-minute focused study blocks into open slots.
+    *   Label each block with a concrete, observable deliverable (e.g., ""summarize Lecture 4 mechanisms"" instead of ""study biology"").
+    *   Reserve at least **20% of weekly study hours** as buffer blocks for spillover, unexpected readings, or slower problem sets.
+
+**Additional Tips for Realism:**
+*   **Daily Check:** At the end of each day, spend five minutes marking completed deliverables, moving unfinished blocks to the next buffer slot, and noting if time estimates were too optimistic.
+*   **Weekly Retro:** Conduct a 15-minute review (Friday or Sunday) to compare planned versus actual hours neutrally. Ask: What was completed? Which methods worked? Where did time estimates miss? What single adjustment will improve next week?
+*   **Mindset:** Treat the plan as a dynamic steering tool, not a rigid rule. A missed block is not a failure but data for calibration.","Creating a realistic weekly study timetable is less about filling every hour with work and more about designing a schedule that accounts for your energy levels, existing commitments, and the specific demands of your courses. A timetable that is too ambitious often leads to burnout and eventual abandonment.
+
+Here is a step-by-step guide to building a sustainable and effective study schedule:
+
+### 1. Audit Your Current Life
+Before adding study time, you must know what you already have.
+*   **List Fixed Commitments:** Mark all non-negotiable items on a blank weekly grid (Mon–Sun). This includes classes, work shifts, sleep (aim for 7–9 hours), meals, and commuting.
+*   **Identify ""Free"" Blocks:** Look for the remaining gaps. Be honest about how much of this time is truly available for deep focus versus time needed for relaxation or social interaction.
+
+### 2. Prioritize Your Tasks
+Not all study tasks are equal. Use a simple prioritization method:
+*   **High Priority/High Urgency:** Upcoming exams, major assignments due soon.
+*   **High Priority/Low Urgency:** Long-term projects, reading for next week’s lectures.
+*   **Low Priority:** Reviewing notes, organizing files.
+*   **Rule of Thumb:** Schedule high-priority tasks during your peak energy times (see Step 3).
+
+### 3. Know Your Peak Energy Times
+*   **Identify Your Chronotype:** Are you a morning person or a night owl?
+*   **Match Tasks to Energy:**
+    *   **High-Energy Blocks:** Use for difficult, cognitively demanding tasks (e.g., solving complex math problems, writing essays, learning new concepts).
+    *   **Low-Energy Blocks:** Use for lighter tasks (e.g., reviewing flashcards, organizing notes, listening to lecture recordings).
+
+### 4. Use Time-Blocking (Not Just To-Do Lists)
+Instead of writing ""Study Biology,"" write ""Study Biology: Chapter 5, pages 120–140"" in a specific time slot.
+*   **Be Specific:** Vague tasks lead to","[{""source"": ""01_weekly_planning.md"", ""chunk_id"": ""01_weekly_planning.md::chunk-0"", ""score"": 0.7876}, {""source"": ""22_semester_reflection.md"", ""chunk_id"": ""22_semester_reflection.md::chunk-0"", ""score"": 0.6628}, {""source"": ""01_weekly_planning.md"", ""chunk_id"": ""01_weekly_planning.md::chunk-1"", ""score"": 0.6491}, {""source"": ""01_weekly_planning.md"", ""chunk_id"": ""01_weekly_planning.md::chunk-2"", ""score"": 0.5927}]",Relevant: directly outlines how to build a realistic weekly timetable.,"Correct & grounded in 01_weekly_planning.md and 22_semester_reflection.md (Three-Layer Weekly Block Protocol, 50-90 min blocks, 20% buffer, daily check, weekly retro).","Yes — complete, structured, and grounded in CampusReady's 3-layer protocol & 20% buffer rule; baseline is generic and truncates mid-sentence at max_tokens."
+2,"What is active recall, and how can I use it?",02_active_recall.md,True,02_active_recall.md,0.7132,"**What is Active Recall?**
+Active recall is the deliberate process of pulling information out of memory before looking at notes, slides, or textbooks. Unlike passive exposure (such as rereading or highlighting), which creates a false sense of familiarity, active recall tests whether you can actually reconstruct ideas independently, which is essential for exam performance.
+
+**How to Use It: The Four-Step Recall Loop**
+To practice active recall effectively, follow these four steps:
+
+1.  **Prime:** Review the topic heading or learning objectives for two minutes to help your brain understand the scope of the material.
+2.  **Retrieve:** Close your notes and actively produce the information. You can do this by:
+    *   Explaining the concept aloud.
+    *   Sketching a diagram from memory.
+    *   Answering practice prompts on a blank sheet.
+    *   Using flashcards that test one clear question per card (avoid cards with full paragraphs of facts).
+3.  **Verify:** Immediately check your answers against reliable course notes or worked solutions. Mark any missed steps, imprecise definitions, or forgotten conditions in a different color.
+4.  **Target:** During follow-up review, focus only on the gaps you identified in the verification step. Do not re-study material you already recalled accurately.
+
+**Practical Tips:**
+*   **Embrace the Strain:** Feeling mental strain during recall is normal and productive. Use incomplete first attempts as diagnostic feedback rather than a judgment of your ability.
+*   **Integrate with Notes:** Within 24 hours after class, spend 10–15 minutes consolidating your notes. Add self-test questions in the left cue column of your notes; these become ready-made prompts for active recall later.
+*   **Structure Your Study Sessions:** Use the **20-60-20 Split**:
+    *   **20%:** Orient yourself with headings or a brief skim.
+    *   **60%:** Closed-book retrieval (practice questions, blank-page brain dumps, or derivations).
+    *   **20%:** Verify errors and do targeted rereading.","**Active recall** (also known as retrieval practice) is a learning strategy where you actively engage your brain to retrieve information from memory, rather than passively re-reading or re-listening to material.
+
+### Why It Works
+When you try to remember something, you are strengthening the neural pathways associated with that information. This makes it easier to recall in the future. In contrast, passive review (like highlighting or re-reading) creates an ""illusion of competence""—you recognize the material, but you haven’t actually tested your ability to retrieve it.
+
+### How to Use Active Recall
+
+Here are several practical ways to implement active recall in your studies:
+
+#### 1. The ""Blank Page"" Method
+- After reading a chapter or section, close your book.
+- Take a blank sheet of paper and write down everything you can remember about the topic.
+- Open your book and check what you missed. Focus on the gaps in your knowledge.
+
+#### 2. Flashcards
+- Create flashcards with a question on one side and the answer on the other.
+- **Key tip:** Don’t just look at the answer. Force yourself to think of the answer before flipping the card.
+- Use apps like Anki or Quizlet, which use spaced repetition to schedule reviews at optimal times.
+
+#### 3. Self-Quizzing
+- Instead of re-reading notes, create questions from your material.
+- Example: If your notes say ""The mitochondria is the powerhouse of the cell,"" turn it into a question: ""What is the function of the mitochondria?""
+- Test yourself regularly, not just before exams.
+
+#### 4. Teach It to Someone Else (The Feynman Technique)
+- Try to explain the concept in simple terms, as if you were teaching it to a child or a friend.
+- If you get stuck or can’t explain it clearly, you’ve identified a gap in your understanding. Go back and review that specific part.
+
+#### 5. Practice Problems
+- For subjects like math, physics, or law, work through practice problems without looking at the solutions first.
+- Struggling to solve a problem is a","[{""source"": ""02_active_recall.md"", ""chunk_id"": ""02_active_recall.md::chunk-0"", ""score"": 0.7132}, {""source"": ""02_active_recall.md"", ""chunk_id"": ""02_active_recall.md::chunk-1"", ""score"": 0.4856}, {""source"": ""05_lecture_note_taking.md"", ""chunk_id"": ""05_lecture_note_taking.md::chunk-2"", ""score"": 0.4188}, {""source"": ""06_retrieval_vs_rereading.md"", ""chunk_id"": ""06_retrieval_vs_rereading.md::chunk-0"", ""score"": 0.4126}]",Relevant: defines active recall and provides actionable usage steps.,"Correct & grounded in 02_active_recall.md, 05_lecture_note_taking.md, and 06_retrieval_vs_rereading.md (Four-Step Recall Loop, cue-column prompts, 20-60-20 split).",Yes — integrates CampusReady's Four-Step Recall Loop and 20-60-20 split cleanly; baseline is generic and truncates mid-sentence.
+3,How does spaced repetition help long-term memory?,03_spaced_repetition.md,True,03_spaced_repetition.md,0.6585,"Based on the provided knowledge base, spaced repetition helps long-term memory by distributing review sessions across days and weeks rather than cramming. This approach forces stronger memory reconstruction by reviewing material right before it fades, which improves retention for cumulative exams.
+
+To maximize this benefit, you should:
+*   **Schedule reviews early:** Start short spaced reviews from the first week a topic is taught, not just before finals.
+*   **Use active retrieval:** Each review session must involve actively recalling information (e.g., practice questions, blank-page brain dumps) rather than just skimming slides.
+*   **Adjust intervals dynamically:** If you recall a concept easily, push the next review further out; if you struggle, shorten the gap to 1–2 days.
+*   **Track reviews:** Use a calendar, spreadsheet, or flashcard deck to manage these scheduled touchpoints.
+
+Simply re-reading material without active retrieval wastes the spacing effect, as recognition is different from the ability to generate answers independently.","Spaced repetition helps long-term memory primarily by counteracting the **forgetting curve** and leveraging specific cognitive mechanisms that strengthen neural connections over time.
+
+Here’s a breakdown of how it works:
+
+### 1. Combating the Forgetting Curve
+In 1885, Hermann Ebbinghaus demonstrated that memory retention declines rapidly after initial learning. Without review, we forget a significant portion of new information within hours or days. Spaced repetition interrupts this decay by reviewing material at increasing intervals (e.g., 1 day, 3 days, 7 days, 21 days), just before the information is likely to be forgotten. This ""re-encoding"" resets the forgetting curve, allowing retention to extend further into the future.
+
+### 2. The Testing Effect (Retrieval Practice)
+Spaced repetition relies heavily on **active recall** rather than passive review. When you attempt to retrieve information from memory, you strengthen the neural pathways associated with that memory. This process, known as the *testing effect* or *retrieval practice*, makes the memory more robust and accessible in the future. Each successful retrieval reinforces the memory trace.
+
+### 3. Consolidation and Neural Strengthening
+Memory consolidation is the process by which short-term memories are stabilized into long-term storage. This process occurs largely during sleep and rest periods. Spacing out reviews allows time for consolidation to occur between sessions. Each subsequent retrieval after a delay requires more effort, which signals to the brain that the information is important, leading to stronger synaptic connections (a process related to *long-term potentiation*).
+
+### 4. The Desirable Difficulty Principle
+Psychologist Robert Bjork proposed that learning is more effective when it involves ""desirable difficulties."" Retrieving information after a delay is harder than reviewing it immediately, but this difficulty enhances long-term retention. The effort required to recall information after a gap makes the memory more durable than effortless, massed practice (cramming).
+
+### 5. Interleaving and Context Variation
+While not exclusive to spaced repetition, many spaced repetition systems naturally incorporate **interleaving** (mixing different topics or types of problems) and varying contexts. This helps the brain","[{""source"": ""03_spaced_repetition.md"", ""chunk_id"": ""03_spaced_repetition.md::chunk-0"", ""score"": 0.6585}, {""source"": ""03_spaced_repetition.md"", ""chunk_id"": ""03_spaced_repetition.md::chunk-2"", ""score"": 0.5735}, {""source"": ""06_retrieval_vs_rereading.md"", ""chunk_id"": ""06_retrieval_vs_rereading.md::chunk-0"", ""score"": 0.538}, {""source"": ""02_active_recall.md"", ""chunk_id"": ""02_active_recall.md::chunk-1"", ""score"": 0.453}]",Relevant: explains why spaced repetition improves long-term retention and how to apply it.,"Correct & grounded in 03_spaced_repetition.md (chunks 0 and 2) and 06_retrieval_vs_rereading.md; note that chunk-1 (1-3-7-14 cadence) was not in Top-4, so exact day intervals were omitted.","Partial/Yes — concise, complete, and grounded without truncation (unlike baseline, which cuts off mid-sentence), though chunk-1's 1-3-7-14 cadence fell outside Top-4."
+4,What should I do when I have several deadlines in the same week?,04_deadline_management.md,True,04_deadline_management.md,0.5669,"When multiple deadlines land in the same week, use the **Dependency-First Triage Matrix** to create an ordered queue and reduce panic. Follow these practical steps:
+
+1.  **List and Prioritize:** Create a single list of all deliverables with four columns: official due date, grade weight, estimated hours remaining, and prerequisite dependencies. Prioritize tasks that block later steps (e.g., dataset cleaning, literature searches, group coordination) before polishing independent tasks.
+2.  **Set Internal Milestones:** For any assignment taking more than four hours, set personal internal milestones at least 48 hours ahead of the official submission time. This leaves margin for formatting, citations, and upload checks.
+3.  **Use Alternating Work Blocks:**
+    *   **Morning Peak-Focus Blocks:** Dedicate these to high-weight, cognitively demanding deliverables.
+    *   **Afternoon Short Blocks:** Reserve 30-minute blocks for low-friction maintenance tasks like reference formatting or email check-ins.
+4.  **Communicate Early if Needed:** If the workload becomes genuinely unmanageable due to illness or exceptional circumstances, contact your instructor or academic advisor early with your current progress, rather than waiting until after a deadline passes.","Managing multiple deadlines in a single week is a common challenge that can lead to stress and burnout if not handled strategically. Here is a step-by-step approach to help you navigate this period effectively:
+
+### 1. **Assess and Prioritize**
+   - **List all tasks**: Write down every deadline, including smaller tasks that contribute to larger projects.
+   - **Use the Eisenhower Matrix**: Categorize tasks into:
+     - **Urgent and Important**: Do these immediately.
+     - **Important but Not Urgent**: Schedule these for specific times.
+     - **Urgent but Not Important**: Delegate if possible, or handle quickly.
+     - **Neither Urgent nor Important**: Eliminate or postpone.
+   - **Identify dependencies**: Some tasks may need to be completed before others can start.
+
+### 2. **Break Down Large Projects**
+   - **Chunking**: Divide large assignments into smaller, manageable tasks. For example, instead of “Write research paper,” break it into “Outline,” “Draft introduction,” “Write body paragraphs,” etc.
+   - **Estimate time**: Assign realistic time estimates to each subtask.
+
+### 3. **Create a Realistic Schedule**
+   - **Time-blocking**: Allocate specific blocks of time for each task in your calendar. Include buffer time for unexpected issues.
+   - **Work backward from deadlines**: Start with the final deadline and work backward to determine when each subtask should be completed.
+   - **Include breaks**: Schedule short breaks (e.g., 5–10 minutes every hour) to maintain focus and prevent burnout.
+
+### 4. **Communicate Early**
+   - **Inform stakeholders**: If you anticipate missing a deadline or need more time, communicate this as early as possible. Most professors, managers, or clients prefer advance notice over last-minute surprises.
+   - **Negotiate if necessary**: Ask if deadlines can be extended or if priorities can be adjusted.
+
+### 5. **Minimize Distractions**
+   - **Create a focused environment**: Use noise-canceling headphones, turn off notifications, or work in a quiet space.","[{""source"": ""04_deadline_management.md"", ""chunk_id"": ""04_deadline_management.md::chunk-0"", ""score"": 0.5669}, {""source"": ""04_deadline_management.md"", ""chunk_id"": ""04_deadline_management.md::chunk-1"", ""score"": 0.523}, {""source"": ""22_semester_reflection.md"", ""chunk_id"": ""22_semester_reflection.md::chunk-1"", ""score"": 0.5104}, {""source"": ""01_weekly_planning.md"", ""chunk_id"": ""01_weekly_planning.md::chunk-0"", ""score"": 0.4968}]",Relevant: directly addresses overlapping same-week deadlines.,"Correct & grounded in 04_deadline_management.md (Dependency-First Triage Matrix, 48-hour internal milestones, morning vs. afternoon blocks, early communication).","Yes — supplies CampusReady's specific triage columns, 48-hour internal buffer, and alternating blocks instead of generic Eisenhower-matrix advice."
+5,How can I take useful notes during a lecture?,05_lecture_note_taking.md,True,05_lecture_note_taking.md,0.682,"Based on the provided knowledge base, here is how to take useful notes during a lecture using the **Before-During-After Note Workflow**:
+
+**1. Prepare Before Class (5 minutes)**
+*   Preview the lecture title, headings, and key terms.
+*   Arrive with an outline ready to guide your note-taking.
+
+**2. During the Lecture**
+*   **Use a Three-Zone Page Layout:**
+    *   **Main Notes Area:** Record core claims, definitions, worked examples, causal links, and instructor emphasis.
+    *   **Left Cue Column:** Use this narrow column for questions.
+    *   **Bottom Summary Box:** Leave space for a post-class summary.
+*   **Focus on Synthesis, Not Transcription:** Do not try to type every word. This reduces comprehension because cognitive effort is spent on transcription rather than understanding.
+*   **Use Consistent Abbreviations:** This helps speed up note-taking.
+*   **Mark Unclear Points:** If an explanation moves too fast or feels unclear, place a `?` marker in the left cue column. Do not stall; keep listening to avoid missing subsequent content.
+
+**3. After Class (Within 24 hours)**
+*   **Consolidate Notes (10–15 minutes):**
+    *   Resolve `?` marks using textbook sections or office hours.
+    *   Add self-test questions in the left cue column (these become prompts for active recall).
+    *   Write a 2–3 sentence summary in your own words in the bottom summary box.
+
+This approach ensures your notes capture structure and meaning, facilitating better comprehension and later review.","Taking effective notes during a lecture is less about transcribing every word and more about **active processing**. The goal is to capture the main ideas, understand the logic, and create a resource that is actually useful for later review.
+
+Here is a practical, step-by-step guide to taking useful lecture notes:
+
+### 1. Before the Lecture: Set the Stage
+*   **Preview the material:** Skim the textbook chapter, slides, or reading list beforehand. Knowing the key terms and structure helps you recognize what’s important when you hear it.
+*   **Prepare your tools:** Have your notebook, laptop, or tablet ready. If using a laptop, disable notifications. If using paper, use a dedicated notebook for that course.
+*   **Choose a note-taking method:** Pick a system that fits your learning style (see below).
+
+### 2. During the Lecture: Capture, Don’t Transcribe
+*   **Listen for cues:** Lecturers often signal importance with phrases like:
+    *   “This is important…”
+    *   “You need to know this for the exam…”
+    *   “The key point here is…”
+    *   “Let’s look at an example…”
+*   **Write down:**
+    *   **Main ideas and concepts** (not every word).
+    *   **Definitions** of new terms.
+    *   **Examples** and case studies.
+    *   **Diagrams, charts, or formulas** (draw them quickly; they’re often more memorable than text).
+    *   **Questions** you have (mark them with a “?” so you can follow up later).
+*   **Use abbreviations and symbols:** Create your own shorthand (e.g., “w/” for with, “→” for leads to, “∴” for therefore). This saves time and keeps up with the speaker.
+*   **Leave space:** Don’t write line by line. Leave gaps between points so you can add details later or insert missing information.
+
+### 3. After the Lecture: Process and Refine
+*   **Review within 24 hours:** Memory fades quickly. Spend","[{""source"": ""05_lecture_note_taking.md"", ""chunk_id"": ""05_lecture_note_taking.md::chunk-0"", ""score"": 0.682}, {""source"": ""05_lecture_note_taking.md"", ""chunk_id"": ""05_lecture_note_taking.md::chunk-1"", ""score"": 0.5991}, {""source"": ""18_feedback_and_revision.md"", ""chunk_id"": ""18_feedback_and_revision.md::chunk-0"", ""score"": 0.5323}, {""source"": ""05_lecture_note_taking.md"", ""chunk_id"": ""05_lecture_note_taking.md::chunk-2"", ""score"": 0.5246}]",Relevant: provides a full lecture note-taking workflow.,"Correct & grounded in 05_lecture_note_taking.md (Before-During-After Note Workflow, three-zone layout, '?' marker, 24-hour 10-15 min consolidation).",Yes — complete workflow with exact time boxes and three-zone layout; baseline repeats generic advice and truncates at 'Spend'.
+6,What is the difference between rereading and retrieval practice?,06_retrieval_vs_rereading.md,True,06_retrieval_vs_rereading.md,0.7187,"Based on the provided knowledge base, here is the difference between rereading and retrieval practice:
+
+**1. Core Mechanism**
+*   **Rereading:** Involves repeated exposure to notes or textbooks. This creates a ""illusion of competence"" because recognition of familiar terminology feels like understanding, but it does not guarantee the ability to generate explanations or solve problems independently.
+*   **Retrieval Practice:** Flips the workflow by requiring you to **produce an answer from memory first** (e.g., via practice questions, blank-page brain dumps, or derivations) and only then check source material to verify accuracy.
+
+**2. Role in Study Sessions**
+*   **Rereading:** Should be used sparingly. It is useful for:
+    *   Encountering brand-new material for the first time.
+    *   Checking exact definitions after a failed recall attempt.
+    *   Serving as a ""targeted repair tool"" for specific mistakes uncovered during retrieval.
+*   **Retrieval Practice:** Should be the primary focus of study. According to the **20-60-20 Study Session Split**, 60% of a session should be dedicated to closed-book retrieval.
+
+**3. Outcome**
+*   **Rereading:** Leads to passive recognition, which is distinct from active generation.
+*   **Retrieval Practice:** Provides diagnostic feedback. The mental strain felt during recall is productive and helps identify specific gaps (such as terminology, prerequisite gaps, or worked steps) that need targeted review.
+
+**Practical Step:**
+Instead of rereading a chapter, spend the majority of your study time attempting to answer questions or explain concepts from memory, then use rereading only to correct specific errors you identified.","The primary difference between **rereading** and **retrieval practice** lies in the cognitive effort required and the resulting impact on long-term memory retention. While both involve interacting with previously learned material, they operate through fundamentally different psychological mechanisms.
+
+### 1. Rereading (Passive Recognition)
+*   **Definition:** Going over material again, such as highlighting notes, reading a textbook chapter a second time, or reviewing flashcards by looking at the answer.
+*   **Cognitive Process:** This is a **passive** process. It relies on **recognition** (you see the information and think, ""Yes, I know this"").
+*   **The ""Illusion of Competence"":** Rereading often creates a false sense of mastery. Because the material is familiar and easy to process, it feels like you have learned it well. However, this familiarity is often superficial.
+*   **Memory Impact:** It strengthens short-term memory and recognition but is **poor** at strengthening long-term retention or the ability to recall information without cues.
+
+### 2. Retrieval Practice (Active Recall)
+*   **Definition:** Actively pulling information out of your memory without looking at the source material. Examples include taking practice tests, writing down everything you remember about a topic, or using flashcards where you cover the answer and force yourself to recall it before checking.
+*   **Cognitive Process:** This is an **active** process. It relies on **recall** (you must generate the information from your own memory).
+*   **The ""Testing Effect"":** The act of retrieving information strengthens the neural pathways associated with that memory. It makes the memory more accessible and durable in the future.
+*   **Memory Impact:** It is one of the most effective evidence-based strategies for **long-term retention** and deep learning. It also helps identify gaps in knowledge (you realize what you *don’t* know).
+
+### Key Differences Summarized
+
+| Feature | Rereading | Retrieval Practice |
+| :--- | :--- | :--- |
+| **Effort Level** | Low (passive) | High (active) |","[{""source"": ""06_retrieval_vs_rereading.md"", ""chunk_id"": ""06_retrieval_vs_rereading.md::chunk-0"", ""score"": 0.7187}, {""source"": ""06_retrieval_vs_rereading.md"", ""chunk_id"": ""06_retrieval_vs_rereading.md::chunk-1"", ""score"": 0.6942}, {""source"": ""10_when_a_topic_is_unclear.md"", ""chunk_id"": ""10_when_a_topic_is_unclear.md::chunk-0"", ""score"": 0.459}, {""source"": ""02_active_recall.md"", ""chunk_id"": ""02_active_recall.md::chunk-1"", ""score"": 0.439}]",Relevant: clearly contrasts rereading and retrieval practice.,"Correct & grounded in 06_retrieval_vs_rereading.md (illusion of competence, 20-60-20 split, targeted repair role of rereading).","Yes — concise, structured comparison grounded in the 20-60-20 split; baseline is verbose and truncates inside a markdown table."
+7,How can I reduce distractions while studying?,07_focus_and_distractions.md,True,07_focus_and_distractions.md,0.6538,"Based on the provided knowledge base, here are practical steps to reduce distractions while studying:
+
+1.  **Define a Single Task:** Before starting a study block, write down one single-sentence task definition (e.g., ""complete questions 1 to 6 on Chapter 5""). This prevents concentration breakdown caused by vague goals.
+2.  **Clear Visual Cues:** Remove every unrelated tab, textbook, and notification from view on your desk and screen.
+3.  **Remove Your Phone:** Place your phone in another room or inside a zipped bag with notifications silenced. Note that merely turning the phone face-down on the desk is insufficient as it still drains attention.
+4.  **Use Timed Intervals:** Match your focus intervals to the task difficulty:
+    *   **25–40 minutes** of single-task work followed by a **5–10 minute screen-free break** (stretch, hydrate, or rest eyes).
+    *   **50-minute blocks** for deep problem solving or writing once momentum is established.
+5.  **Label Blocks with Deliverables:** When planning, label study blocks with observable deliverables (e.g., ""summarize Lecture 4 mechanisms"") rather than vague entries like ""study biology"" to maintain focus on specific outputs.","Reducing distractions is one of the most effective ways to improve study efficiency and retention. Since distractions can be internal (thoughts, fatigue) or external (noise, digital devices), a multi-faceted approach works best.
+
+Here are several evidence-based strategies to help you minimize distractions:
+
+### 1. Optimize Your Physical Environment
+*   **Designate a Study Zone:** Try to study in the same place every day. Your brain will start to associate that location with focus. Avoid studying in bed or on the couch, as these areas are linked to relaxation and sleep.
+*   **Control Noise:** If you’re in a noisy environment, use noise-canceling headphones or earplugs. Alternatively, listen to instrumental music, white noise, or brown noise. Avoid music with lyrics, as it can interfere with verbal processing.
+*   **Declutter Your Desk:** Keep only the materials you need for the current task on your desk. Visual clutter can subconsciously divide your attention.
+
+### 2. Manage Digital Distractions
+*   **Use App Blockers:** Tools like Freedom, Cold Turkey, or Forest can block social media, news sites, or gaming platforms during study sessions.
+*   **Enable “Do Not Disturb” Mode:** Turn off notifications on your phone and computer. If you must keep your phone nearby, place it in another room or in a drawer out of sight.
+*   **Batch Communication:** Check emails and messages only at specific times (e.g., after a study block) rather than reacting to them instantly.
+
+### 3. Structure Your Time
+*   **Use the Pomodoro Technique:** Study for 25 minutes, then take a 5-minute break. After four cycles, take a longer break (15–30 minutes). This makes focus feel manageable and gives your brain regular rest.
+*   **Set Clear Goals:** Before starting, write down exactly what you intend to accomplish in the next hour (e.g., “Read pages 10–20 and summarize key points”). Vague goals like “study biology” are harder to maintain focus on.
+*   **Plan for Breaks:** Use breaks intentionally.","[{""source"": ""07_focus_and_distractions.md"", ""chunk_id"": ""07_focus_and_distractions.md::chunk-0"", ""score"": 0.6538}, {""source"": ""01_weekly_planning.md"", ""chunk_id"": ""01_weekly_planning.md::chunk-1"", ""score"": 0.5114}, {""source"": ""07_focus_and_distractions.md"", ""chunk_id"": ""07_focus_and_distractions.md::chunk-1"", ""score"": 0.5019}, {""source"": ""19_memory_and_sleep.md"", ""chunk_id"": ""19_memory_and_sleep.md::chunk-0"", ""score"": 0.4675}]",Relevant: gives concrete steps to minimize study distractions.,"Correct & grounded in 07_focus_and_distractions.md and 01_weekly_planning.md (single-sentence task, phone out of sight/room, 25-40/50 min blocks, deliverable labels); omits Distraction Parking Lot in chunk-1 synthesis.","Yes — concise, specific, and complete within token limits; baseline gives generic app-blocker advice and truncates."
+8,What is a practical method for breaking down a large assignment?,08_large_assignments.md,True,08_large_assignments.md,0.5372,"Based on the provided knowledge base, a practical method for breaking down a large assignment is the **Five-Milestone Assignment Pipeline**. This approach prevents procrastination by dividing the work into manageable stages rather than attempting to complete it in one sitting.
+
+Here are the practical steps:
+
+1.  **Brief Decode**: Read the assignment prompt and marking rubric line by line. Extract specific details such as exact deliverables, formatting rules, citation style, length limits, and grading weights.
+2.  **Scoping & Evidence**: Gather core sources or design the technical approach for the project.
+3.  **Structural Outline**: Create an outline that maps each section or module of the assignment to specific rubric criteria.
+4.  **Ugly First Draft**: Produce an initial draft without worrying about perfection.
+5.  **Rubric-Led Revision**: Revise the draft using the specific grading criteria identified in the first step.
+
+Additionally, when planning your week, label study blocks with observable deliverables (e.g., ""summarize Lecture 4 mechanisms"" instead of ""study biology"") and reserve at least 20% of your study hours as buffer blocks for spillover or slower tasks.","A highly effective and practical method for breaking down a large assignment is the **""Reverse Engineering"" or ""Backward Planning""** technique.
+
+Here’s how to do it step-by-step:
+
+### 1. Start with the Deadline
+Write down the final due date and time. This is your anchor point.
+
+### 2. Identify the Final Deliverable
+Clearly define what the finished product looks like. For example:
+- A 10-page research paper
+- A 5-minute video presentation
+- A 500-line code project
+- A 20-slide slide deck
+
+### 3. Work Backwards to Identify Major Milestones
+Ask: *“What must be completed before I can start the final step?”*
+Break the project into 3–5 major phases. For a research paper, these might be:
+- Phase 1: Research & Source Gathering
+- Phase 2: Outline & Thesis Statement
+- Phase 3: First Draft
+- Phase 4: Revision & Editing
+- Phase 5: Final Proofreading & Submission
+
+### 4. Break Each Milestone into Smaller, Actionable Tasks
+Now, break each phase into tasks that take **1–3 hours** to complete. This is the key to making the work feel manageable.
+- *Instead of:* “Do research”
+- *Try:* “Find 5 peer-reviewed articles on Topic A” or “Read and take notes on Article 1”
+
+### 5. Assign Realistic Time Estimates
+Estimate how long each small task will take. Be honest—most people underestimate. Add a 20% buffer for unexpected delays.
+
+### 6. Schedule Tasks on Your Calendar
+Place these small tasks into your calendar, working backward from the deadline. Ensure you have:
+- **Buffer days** before the deadline for final checks.
+- **Rest days** to avoid burnout.
+- **Realistic daily commitments** (don’t schedule 10 hours of work if you only have 4 free).
+
+### 7. Use the “Next Action” Principle
+Each day, look at your calendar and identify the **single next action** you","[{""source"": ""08_large_assignments.md"", ""chunk_id"": ""08_large_assignments.md::chunk-0"", ""score"": 0.5372}, {""source"": ""11_productive_group_study.md"", ""chunk_id"": ""11_productive_group_study.md::chunk-1"", ""score"": 0.4554}, {""source"": ""20_organizing_digital_files.md"", ""chunk_id"": ""20_organizing_digital_files.md::chunk-1"", ""score"": 0.4343}, {""source"": ""01_weekly_planning.md"", ""chunk_id"": ""01_weekly_planning.md::chunk-1"", ""score"": 0.3873}]",Relevant: presents a structured method for breaking down large assignments.,Correct & grounded in 08_large_assignments.md and 01_weekly_planning.md (Five-Milestone Assignment Pipeline + 20% buffer blocks).,Yes — delivers CampusReady's exact 5-milestone pipeline and completes cleanly; baseline is generic backward-planning and truncates mid-sentence.
+9,How should I prepare for an exam over two weeks?,09_two_week_exam_plan.md,True,09_two_week_exam_plan.md,0.676,"Based on the provided knowledge base, you should follow the **Three-Phase Exam Countdown** to prepare for an exam over two weeks. Avoid spending the first ten days passively summarizing notes.
+
+Here are the practical steps for each phase:
+
+**Phase 1: Triage (Days 14–12)**
+*   List every examinable topic.
+*   Rate each topic as **Red** (weak), **Amber** (partial), or **Green** (confident) using quick diagnostic questions rather than gut feeling.
+*   Build a 12-day schedule that weights **Red** and high-mark topics twice as heavily as Green topics.
+
+**Phase 2: Targeted Drilling (Days 11–4)**
+*   Run daily active-recall and problem-solving blocks.
+*   Maintain a dedicated error log for every mistake.
+*   Revisit **Red** topics every 2–3 days.
+
+**Phase 3: Mixed Simulation (Days 3–1)**
+*   Shift from topic-by-topic study to mixed, timed past-paper simulations that mirror exam conditions.
+*   Use the final evening only for a light 30-minute formula or outline check.
+*   Protect 7–9 hours of sleep; avoid all-night cramming as it degrades working memory and recall speed.
+
+**General Planning Tip:**
+When assigning study blocks, label them with observable deliverables (e.g., ""solve ten practice problems from Sheet 2"") rather than vague entries (e.g., ""study biology""). Reserve at least 20% of your weekly study hours as buffer blocks for spillover or slower problem sets.","Preparing for an exam over a two-week period is an excellent opportunity to build deep understanding rather than just memorizing facts. This timeframe allows you to move through the stages of learning effectively: **acquisition, consolidation, and retrieval**.
+
+Here is a structured, evidence-based strategy to maximize your preparation:
+
+### Phase 1: Diagnosis & Planning (Days 1–2)
+Before you start studying, you need to know what you’re dealing with.
+
+1.  **Audit Your Materials:** Gather all syllabi, lecture notes, textbooks, past papers, and assignment briefs.
+2.  **Identify High-Yield Topics:** Look for recurring themes in past exams or topics your instructor emphasized. Not all topics are weighted equally.
+3.  **Assess Your Baseline:** Take a short, ungraded practice quiz or review old assignments to identify weak areas. Be honest about what you don’t understand.
+4.  **Create a Realistic Schedule:**
+    *   Break the two weeks into **daily blocks** (e.g., 2–3 hours per day, or 4–5 hours on weekdays, 6–8 on weekends).
+    *   **Space out topics:** Don’t study one subject for 10 hours straight. Interleave different subjects or topics to improve retention.
+    *   **Include buffer time:** Plan for 20% less than you think you can do. Life happens.
+
+### Phase 2: Active Learning & Consolidation (Days 3–9)
+This is the core study phase. Avoid passive reading (highlighting, re-reading notes). Instead, use **active recall** and **spaced repetition**.
+
+1.  **Active Recall:**
+    *   Close your book and try to write down everything you remember about a topic.
+    *   Use flashcards (digital like Anki or physical) for key definitions, formulas, or concepts.
+    *   Teach the material to someone else (or an imaginary audience). If you can’t explain it simply, you don’t understand it well enough.
+2.  **Spaced Repetition:**
+    *   Review material at increasing intervals","[{""source"": ""09_two_week_exam_plan.md"", ""chunk_id"": ""09_two_week_exam_plan.md::chunk-0"", ""score"": 0.676}, {""source"": ""09_two_week_exam_plan.md"", ""chunk_id"": ""09_two_week_exam_plan.md::chunk-2"", ""score"": 0.5933}, {""source"": ""01_weekly_planning.md"", ""chunk_id"": ""01_weekly_planning.md::chunk-1"", ""score"": 0.5695}, {""source"": ""09_two_week_exam_plan.md"", ""chunk_id"": ""09_two_week_exam_plan.md::chunk-1"", ""score"": 0.5521}]",Relevant: lays out a day-by-day two-week exam plan.,"Correct & grounded in 09_two_week_exam_plan.md and 01_weekly_planning.md (Three-Phase Exam Countdown: Days 14-12 Red/Amber/Green triage, Days 11-4 drilling, Days 3-1 simulation, 7-9h sleep).",Yes — specific Red/Amber/Green weighting and phased countdown directly match the KB and finish cleanly; baseline truncates at Phase 2.
+10,What should I do if I do not understand a topic after studying it?,10_when_a_topic_is_unclear.md,True,10_when_a_topic_is_unclear.md,0.5117,"If you do not understand a topic after studying it, do not simply reread the same material repeatedly. Instead, use the **Four-Layer Confusion Diagnosis** to pinpoint exactly where your understanding breaks down:
+
+1.  **Check Terminology**: Write down any symbols or technical words you cannot define in plain language and look up their exact course definitions.
+2.  **Check for Prerequisite Gaps**: Identify if an earlier rule or equation from a previous week was only half-learned, as this often causes advanced topics to stall.
+3.  **Examine a Worked Step**: Cover the solution to a simple example, attempt it line by line, and compare your work to find the very first step where your reasoning diverges.
+4.  **Assess Big-Picture Purpose**: Determine if you understand the overall goal or context of the concept.
+
+Once you have identified the specific layer causing confusion, focus your review on that gap rather than restudying material you already understand.","It is completely normal to feel stuck after studying a topic. In fact, hitting a wall is often a sign that you are engaging deeply with the material rather than just skimming the surface.
+
+Here is a structured approach to help you break through the confusion:
+
+### 1. Pause and Reset
+*   **Take a break:** Your brain needs time to consolidate information. Step away for 10–20 minutes. Go for a walk, stretch, or do something unrelated.
+*   **Check your basics:** Sometimes, confusion in a complex topic stems from a gap in a foundational concept. Review the prerequisites.
+
+### 2. Change Your Approach
+*   **Switch resources:** If your textbook or lecture notes aren’t clicking, try a different source.
+    *   Watch a video explanation (e.g., Khan Academy, CrashCourse, YouTube).
+    *   Read a different textbook or an online article.
+    *   Look for analogies or real-world examples.
+*   **Change your environment:** Move to a different room, library, or café. A change in context can sometimes trigger new neural pathways.
+
+### 3. Active Learning Strategies
+*   **The Feynman Technique:** Try to explain the concept in simple terms, as if you were teaching it to a 12-year-old. If you get stuck, that’s where your gap is. Go back and study that specific part.
+*   **Break it down:** Divide the topic into smaller, manageable chunks. Master one small piece before moving to the next.
+*   **Ask specific questions:** Instead of “I don’t understand this,” identify *what* you don’t understand.
+    *   *Example:* “I understand the formula, but I don’t know when to use it.”
+    *   *Example:* “I can follow the steps, but I don’t understand why step 3 leads to step 4.”
+
+### 4. Seek Help
+*   **Ask a peer:** Explaining it to someone else (or having them explain it to you) can reveal gaps in your understanding.
+*   **Consult an instructor or tutor:** Bring your specific questions","[{""source"": ""10_when_a_topic_is_unclear.md"", ""chunk_id"": ""10_when_a_topic_is_unclear.md::chunk-0"", ""score"": 0.5117}, {""source"": ""10_when_a_topic_is_unclear.md"", ""chunk_id"": ""10_when_a_topic_is_unclear.md::chunk-1"", ""score"": 0.5084}, {""source"": ""14_reading_academic_texts.md"", ""chunk_id"": ""14_reading_academic_texts.md::chunk-0"", ""score"": 0.3911}, {""source"": ""02_active_recall.md"", ""chunk_id"": ""02_active_recall.md::chunk-1"", ""score"": 0.3816}]",Relevant: explains what to do when stuck on a topic after studying.,"Correct & grounded in 10_when_a_topic_is_unclear.md (Four-Layer Confusion Diagnosis: Terminology, Prerequisite Gap, Worked Step, Big-Picture Purpose).","Yes — concise, diagnostic 4-layer method grounded in the KB; baseline is generic and truncates at step 4."
+11,How can group study sessions be made productive?,11_productive_group_study.md,True,11_productive_group_study.md,0.7793,"To make group study sessions productive, follow these structured steps based on the CampusReady **Group Study Charter**:
+
+1.  **Keep the group small:** Limit the group to **three to five students** to ensure everyone actively contributes and prevents passive chatting or one person dominating.
+2.  **Enforce a 15-minute pre-work rule:** Require each member to arrive having already attempted the problem set or summarized an assigned subtopic. Each member must bring **at least two specific questions**.
+3.  **Set a clear agenda:** Start the session with a defined **60-to-90-minute agenda** and a fixed stop time to maintain focus.
+4.  **Rotate active roles:** During the session, use techniques such as:
+    *   Having one person explain a concept without notes while others probe for missing assumptions.
+    *   Members independently solving a problem for five minutes before comparing approaches.
+5.  **Structure the wrap-up:** Reserve the final **10 minutes** to:
+    *   Log unresolved questions for office hours.
+    *   Assign concrete follow-up tasks before ending the session.
+
+This approach ensures the group tests and deepens individual preparation rather than replacing it.","Making group study sessions productive requires shifting the dynamic from passive socializing to active, structured learning. Here are several evidence-based strategies to maximize efficiency:
+
+### 1. Set Clear Goals and an Agenda
+*   **Define the Objective:** Before the session starts, agree on specific topics or problems to cover. Vague goals like “study for the exam” lead to unfocused conversations.
+*   **Create a Timeline:** Allocate specific time blocks for each topic (e.g., 20 minutes on Chapter 3, 15 minutes on practice problems). Use a timer to keep the group on track.
+*   **Assign Roles:** Consider rotating roles such as a *facilitator* (keeps the group on task), a *note-taker* (records key points), and a *timekeeper*.
+
+### 2. Use Active Learning Techniques
+*   **Teach Each Other:** Have one member explain a concept to the group. Teaching forces the explainer to organize their thoughts and identify gaps in their understanding.
+*   **Practice Problems Together:** Work through practice questions or past exams. Discuss *why* certain answers are correct or incorrect, not just the final answer.
+*   **The Feynman Technique:** Ask members to explain complex ideas in simple terms. If someone can’t explain it simply, they don’t fully understand it yet.
+
+### 3. Establish Ground Rules
+*   **No Phones/Social Media:** Agree to put devices away or use them only for looking up specific information.
+*   **Stay on Topic:** If the conversation drifts into socializing, gently redirect it back to the agenda.
+*   **Respect Different Pacing:** Allow quieter members time to think before speaking. Avoid dominating the conversation.
+
+### 4. Keep Groups Small and Committed
+*   **Ideal Size:** 3–5 people is usually optimal. Larger groups tend to have more social friction and less individual accountability.
+*   **Commitment:** Ensure all members are willing to prepare before the session. If someone hasn’t read the material, the group will spend time catching them up rather than advancing.
+
+### 5. End with a Summary and","[{""source"": ""11_productive_group_study.md"", ""chunk_id"": ""11_productive_group_study.md::chunk-0"", ""score"": 0.7793}, {""source"": ""11_productive_group_study.md"", ""chunk_id"": ""11_productive_group_study.md::chunk-1"", ""score"": 0.5609}, {""source"": ""01_weekly_planning.md"", ""chunk_id"": ""01_weekly_planning.md::chunk-1"", ""score"": 0.5188}, {""source"": ""06_retrieval_vs_rereading.md"", ""chunk_id"": ""06_retrieval_vs_rereading.md::chunk-0"", ""score"": 0.4998}]",Relevant: explains how to run productive group study sessions.,"Correct & grounded in 11_productive_group_study.md (Group Study Charter: 3-5 students, 15-min pre-work, 2 questions, 60-90 min agenda, 10-min wrap-up).",Yes — concrete rules and timings from CampusReady's charter; baseline is generic and truncates at heading 5.
+12,How can I avoid burnout during a demanding semester?,12_avoiding_burnout.md,True,12_avoiding_burnout.md,0.6795,"Based on the provided knowledge base, here are practical steps to avoid burnout during a demanding semester:
+
+**1. Establish Non-Negotiable Infrastructure**
+Treat the following as essential, non-negotiable parts of your routine:
+*   **Sleep:** Aim for 7–9 hours per night.
+*   **Nutrition:** Eat regular meals.
+*   **Movement:** Engage in daily physical activity.
+*   **Rest:** Protect at least one evening per week as completely ""off-duty"" (no study).
+
+**2. Manage Cognitive Load**
+During heavy weeks, alternate between high-cognitive-load tasks (e.g., proof writing, debugging, complex analysis) and lighter administrative tasks (e.g., organizing citations, formatting figures). This prevents sustained mental fatigue.
+
+**3. Combat Perfectionism**
+When energy is low, set a ""minimum viable progress"" target instead of demanding flawless output. Examples include:
+*   Drafting two rough paragraphs.
+*   Solving three starter problems.
+This keeps momentum going without requiring peak performance.
+
+**4. Recognize Early Warning Signs**
+Monitor for these gradual signs of burnout:
+*   Persistent exhaustion even after resting.
+*   Cynicism toward coursework.
+*   Rising procrastination on simple tasks.
+*   Declining concentration despite long hours at a desk.
+
+**5. Seek Professional Support if Needed**
+If exhaustion, hopelessness, or anxiety persists across weeks or disrupts your daily life, study strategies are insufficient. Seek support from university counseling services or a qualified healthcare professional.
+
+**Note:** The context does not provide specific information on time-management techniques for breaking down large assignments (such as the ""Five-Milestone Assignment Pipeline"" mentioned in a different source), but the steps above focus specifically on the *sustainability* and *burnout prevention* aspects outlined in the primary source.","Avoiding burnout during a demanding semester is less about ""pushing through"" and more about sustainable energy management. Burnout typically results from chronic stress that isn't managed, leading to emotional, physical, and mental exhaustion.
+
+Here is a practical, evidence-based framework to help you maintain your well-being:
+
+### 1. Protect Your Sleep Non-Negotiably
+Sleep is the foundation of cognitive function and emotional regulation.
+*   **Prioritize consistency:** Aim for 7–9 hours per night. Try to go to bed and wake up at the same time, even on weekends.
+*   **Create a wind-down routine:** Avoid screens (blue light) for 30–60 minutes before bed. Read a physical book, stretch, or practice deep breathing.
+*   **Don’t sacrifice sleep for study:** Research consistently shows that sleep-deprived students retain less information and perform worse on exams than those who sleep well.
+
+### 2. Use Strategic Time Management
+Burnout often comes from feeling overwhelmed by a lack of control.
+*   **Break tasks into micro-steps:** Instead of ""Study for Exam,"" break it down into ""Read Chapter 3,"" ""Do 5 practice problems,"" ""Review notes."" This reduces the psychological barrier to starting.
+*   **Use time-blocking:** Schedule specific blocks for studying, breaks, meals, and leisure. Treat these blocks as appointments with yourself.
+*   **The ""Two-Minute Rule"":** If a task takes less than two minutes (e.g., emailing a professor, filing a document), do it immediately to clear mental clutter.
+*   **Learn to say ""no"":** Protect your time. If you’re already at capacity, politely decline new commitments.
+
+### 3. Build in Active Recovery
+Rest is not passive; it’s active recovery.
+*   **Take strategic breaks:** Use techniques like the Pomodoro Method (25 minutes of focused work, 5-minute break). During breaks, step away from your desk. Walk, stretch, or hydrate.
+*   **Schedule ""guilt-free"" downtime:** Block out time for hobbies, socializing, or relaxation","[{""source"": ""12_avoiding_burnout.md"", ""chunk_id"": ""12_avoiding_burnout.md::chunk-0"", ""score"": 0.6795}, {""source"": ""12_avoiding_burnout.md"", ""chunk_id"": ""12_avoiding_burnout.md::chunk-1"", ""score"": 0.4371}, {""source"": ""08_large_assignments.md"", ""chunk_id"": ""08_large_assignments.md::chunk-0"", ""score"": 0.4237}, {""source"": ""11_productive_group_study.md"", ""chunk_id"": ""11_productive_group_study.md::chunk-0"", ""score"": 0.4129}]",Relevant: addresses burnout prevention during a demanding semester.,"Correct & grounded in 12_avoiding_burnout.md (7-9h sleep, regular meals, off-duty evening, cognitive load alternation, minimum viable progress, early warning signs, professional support boundary).","Yes — complete, accurate, and transparently respects context boundaries; baseline is generic and truncates mid-sentence."
